@@ -1,6 +1,8 @@
 # Mockingjay Whistle Trainer
 
-Practice the four-note Mockingjay whistle from The Hunger Games in your browser. [Open the Mockingjay Whistle Trainer](https://skushneryuk.github.io/mockingjay-whistle/) · [Тренажёр свиста сойки-пересмешницы](https://skushneryuk.github.io/mockingjay-whistle/ru/)
+Practice the four-note Mockingjay whistle from The Hunger Games in your browser. [Open the Mockingjay Whistle Trainer](https://mockingjay-whistle-trainer.github.io/) · [Тренажёр свиста сойки-пересмешницы](https://mockingjay-whistle-trainer.github.io/ru/)
+
+The current site is maintained in the [Mockingjay Whistle Trainer repository](https://github.com/mockingjay-whistle-trainer/mockingjay-whistle-trainer.github.io). The Pages workflow here forwards the previous URLs to the new site.
 
 On narrow and touch screens, start and stop practice from the bottom bar. **Settings** in that bar opens the same controls as the desktop sidebar.
 
@@ -28,7 +30,7 @@ The pitch sequence is G–B♭–A–D. The Russian cards read Соль–Си�
 
 ## Publish later
 
-Push the repository to GitHub. Under **Settings → Pages → Source**, choose **GitHub Actions**, then run **Publish to GitHub Pages** from the **Actions** tab. The manually triggered workflow regenerates the Russian page and uploads `dist/`. The interface assets use relative paths so the site can run under the repository’s Pages subpath. Pages serves it over HTTPS for microphone access. [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+Under **Settings → Pages → Source**, choose **GitHub Actions**, then run **Publish to GitHub Pages** from the **Actions** tab. The workflow publishes the two language redirects alongside the existing assets. [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
 ## Verify
 

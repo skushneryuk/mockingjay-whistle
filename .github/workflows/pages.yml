@@ -22,8 +22,10 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
-      - name: Build Russian page
-        run: node build.mjs
+      - name: Publish redirects to the current trainer
+        run: |
+          cp redirects/en.html dist/index.html
+          cp redirects/ru.html dist/ru/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
           name: ${{ env.PAGES_ARTIFACT_NAME }}
